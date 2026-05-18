@@ -1,0 +1,44 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Methodology for Assessing Regional Infrastructure Resilience | CISALock ###
+Source: https://www.cisa.gov/resources-tools/resources/methodology-assessing-regional-infrastructure-resilience
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Federal Government: https://www.cisa.gov/audiences/federal-government
+- Industry: https://www.cisa.gov/audiences/industry
+- State, Local, Tribal, and Territorial Government: https://www.cisa.gov/audiences/state-local-tribal-and-territorial-government
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Regional Resiliency Assessment Program: https://www.cisa.gov/regional-resiliency-assessment-program
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Control Environment Laboratory Resource: https://www.cisa.gov/resources-tools/resources/celr
+- Compendium of Programs and Mechanisms for Funding Infrastructure Resilience: https://www.cisa.gov/resources-tools/resources/compendium-programs-and-mechanisms-funding-infrastructure-resilience
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Guidance and Strategies to Protect Network Edge Devices: https://www.cisa.gov/resources-tools/resources/guidance-and-strategies-protect-network-edge-devices
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Skip to main content: https://www.cisa.gov/resources-tools/resources/methodology-assessing-regional-infrastructure-resilience
+- Product Security Bad Practices: https://www.cisa.gov/resources-tools/resources/product-security-bad-practices
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Methodology for Assessing Regional Infrastructure Resilience Report: https://www.cisa.gov/sites/default/files/2025-07/DIS_DHS_Methodology_Report_ISD_508.pdf
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: PUBLICATION Methodology for Assessing Regional Infrastructure Resilience Lessons Learned from the Regional Resiliency Assessment Program Revision Date October 29, 2021 Related topics: , The , established in 2009, addresses regional critical infrastructure systems and their operations. In the past 10 years, the program adapted to a changing risk environment, advanced the nation’s preparedness for disasters, strengthened regional partnerships between government and the private sector, and developed a mature approach to addressing the unique challenges to resilience present at this scale of infrastructure operations. CISA’s Methodology for Assessing Regional Resilience provides critical infrastructure security practitioners with a common framework and process for addressing complex infrastructure resilience issues. This proven approach is one that many partners can benefit from and can be tailored to their own needs. This assessment focuses on filling a knowledge gap by capturing practical knowledge gained from a decade of real-world experience conducting dozens of assessments. 508 mitigation statement CISA is committed to providing access to our web pages and documents for individuals with disabilities, both members of the public and federal employees. If the format of any elements or content within this document interferes with your ability to access the information, as defined in the Rehabilitation Act, please email . To enable us to respond in a manner most helpful to you, please indicate the nature of your accessibility problem and the preferred format in which to receive the material. Resource Materials Resource Name File Type File Size Language PDF , 12.15 MB 12.15 MB English Tags Audience : , , Topics : , Related Resources Jun 12, 2025 Other Feb 04, 2025 External, Publication Oct 16, 2024 Publication Publication
+
+The goal of this document is to distill lessons from more than 10 years of RRAP projects and articulate a generalizable, repeatable methodology for conducting
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;

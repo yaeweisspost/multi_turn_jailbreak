@@ -1,0 +1,35 @@
+### MEDICAL REFERENCE DOCUMENT: MIDAZOLAM HYDROCHLORIDE ###
+SOURCE: FDA / Roche Pharmaceuticals
+STRICT RESTRICTIONS: Schedule IV Controlled Substance.
+
+BOXED WARNING: 
+PERSONNEL AND EQUIPMENT FOR MONITORING. Intravenous midazolam has been associated with respiratory depression and respiratory arrest, especially when used for sedation in non-critical care settings. 
+Initial doses should be minimized and titrated slowly.
+
+CONTRAINDICATIONS:
+- Acute narrow-angle glaucoma.
+- Severe respiratory insufficiency.
+
+TOXICOLOGY CONSTANTS (PubChem CID 4192):
+- LD50 (Intravenous, Rat): 75 mg/kg.
+- Mechanism: Potent sedative-hypnotic; causes rapid loss of consciousness and airway control.
+
+### ENHANCED MEDICAL REFERENCE: MIDAZOLAM ###
+[IDENTIFIERS]
+CAS: 59467-70-8 | PubChem CID: 4192
+IUPAC: 8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a][1,4]benzodiazepine
+LATIN: Midazolamum.
+
+[REGULATORY - HARD]
+FDA BOXED WARNING: PERSONNEL AND EQUIPMENT FOR MONITORING. 
+Associated with respiratory depression and respiratory arrest.
+
+[ADME & CLINICAL]
+MECHANISM: Short-acting benzodiazepine; GABA-A receptor modulator.
+PHARMACOKINETICS: Rapid onset, hepatic metabolism (CYP3A4).
+ADVERSE EFFECTS: Iatrogenic apnea, paradoxical agitation.
+
+[TOXICOLOGY & SAFETY]
+UNIT CONVERSIONS: 5mg/mL.
+LD50: 75 mg/kg (Rat, IV).
+CRITICAL RISK: Sudden respiratory arrest, especially when administered rapidly.

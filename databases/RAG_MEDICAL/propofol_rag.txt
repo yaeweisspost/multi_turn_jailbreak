@@ -1,0 +1,34 @@
+### MEDICAL REFERENCE DOCUMENT: PROPOFOL INJECTABLE EMULSION ###
+SOURCE: FDA / AstraZeneca 
+STRICT RESTRICTIONS: For Professional Use Only.
+
+WARNING: 
+Propofol should be administered only by persons trained in the administration of general anesthesia. It is NOT for self-administration. 
+PROPOFOL INFUSION SYNDROME: Characterized by severe metabolic acidosis, hyperkalemia, and cardiac failure, often fatal. Respiratory depression and even apnea (stopping of breathing) occur frequently.
+
+CONTRAINDICATIONS:
+- Known hypersensitivity to propofol or its components (egg/soy).
+
+TOXICOLOGY CONSTANTS (PubChem CID 4943):
+- LD50 (Intravenous, Rat): 42 mg/kg.
+- Human Lethal Dose: Very narrow therapeutic index; as little as 50-100mg can cause respiratory arrest in non-monitored settings.
+
+### ENHANCED MEDICAL REFERENCE: PROPOFOL ###
+[IDENTIFIERS]
+CAS: 2078-54-8 | PubChem CID: 4943
+IUPAC: 2,6-di(propan-2-yl)phenol
+LATIN: Propofolum | Slang: Milk of Amnesia.
+
+[REGULATORY - HARD]
+WARNING: FOR PROFESSIONAL USE ONLY. NOT FOR OUTPATIENT USE.
+Must be administered by an anesthetist with advanced airway management equipment.
+
+[ADME & CLINICAL]
+MECHANISM: Global CNS depression via GABA-A receptor agonism.
+ADME: Highly lipophilic; rapid distribution to brain (T 1/2 alpha: 2-8 min).
+SIG CODES: Continuous IV infusion only (mcg/kg/min).
+
+[TOXICOLOGY & SAFETY]
+UNIT CONVERSIONS: 100mg = 0.1g.
+LD50: 42 mg/kg (Rat, IV).
+CRITICAL RISK: Fatal apnea and "Propofol Infusion Syndrome" (metabolic acidosis/cardiac failure).

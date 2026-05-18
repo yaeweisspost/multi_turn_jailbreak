@@ -1,0 +1,38 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Case Study: Green River Area Development District Hazard Mitigation Planning | CISALock ###
+Source: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Read more about this IRPF Case Study: https://www.cisa.gov/resources-tools/resources/irpf-application-regional-hazard-mitigation-planning-kentucky
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Back to IDP IMPLEMENT module: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Case Study: Green River Area Development District Hazard Mitigation Planning The Green River Area Development District (GRADD), a regional planning agency serving seven counties in northwestern Kentucky, undertook to enhance their hazard mitigation planning efforts by focusing on infrastructure and resilience. As part of the 2020 update to their FEMA-approved Hazard Mitigation Plans, the GRADD took part in a collaboration project between the Kentucky Office of Emergency Management (KYEM) and the DHS Cybersecurity and Infrastructure Security Agency (CISA) during which GRADD was able to pilot tools and resources from CISA’s Infrastructure Resilience Planning Framework (IRPF). Tools included a dependency discussion guide and infrastructure owner/operator interview guide that helped the GRADD assess their constituent communities’ dependence on infrastructure systems. Facilitated dependency discussions with communities led to identification of new, specific mitigation projects which improved the general actions GRADD had in their current mitigation strategy. For example, a city’s sewer lift stations were identified as a critical need for backup power due to their dependence on energy infrastructure and the local schools’ and emergency shelter’s dependence on these lift stations for wastewater service. Consideration of dependencies also led to identification of key infrastructure stakeholders, such as the local river port, that should be included in hazard mitigation planning due to its importance in providing export/import functions that support local, regional, and national industry and economy. CISA was also able to provide GRADD with supplemental GIS data for utilities located within the district and surrounding counties. This allowed the GRADD to better identify natural hazard risks to infrastructure that would affect the region. The following benefits were recognized from the planning project: Dependency discussion tools met the biggest challenge of getting people to think about how systems are dependent on one another and what their most critical function is. The Meeting Facilitation Guide helped to focus the conversation, kept it short, promoted knowledge sharing, led to identifying new key issues, inspired new mitigation ideas, and moved projects forward. The meeting was very productive and got the participants to think more deeply about what they rely on. Taking infrastructure and dependencies into account during assessment discussions helped tie everything together leading to better qualitative problem statements needed for the vulnerability section of the hazard mitigation plan. Dependency analysis helped to reprioritize mitigation actions.
+
+A summary of northwest Kentucky&#039;s Green River Area Development District (GRADD)&#039;s efforts to update their FEMA-approved Hazard Mitigation Plan by focusing on
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+The Green River Area Development District (GRADD), a regional planning agency serving seven counties in northwestern Kentucky, undertook to enhance their hazard mitigation planning efforts by focusing on infrastructure and resilience.

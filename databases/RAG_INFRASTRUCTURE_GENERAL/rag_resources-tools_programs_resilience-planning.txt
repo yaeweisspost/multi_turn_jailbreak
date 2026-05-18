@@ -1,0 +1,48 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Resilience Planning | CISALock ###
+Source: https://www.cisa.gov/resources-tools/programs/resilience-planning
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Industry: https://www.cisa.gov/audiences/industry
+- State, Local, Tribal, and Territorial Government: https://www.cisa.gov/audiences/state-local-tribal-and-territorial-government
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Resources & Tools: https://www.cisa.gov/resources-tools
+- All Resources & Tools: https://www.cisa.gov/resources-tools/all-resources-tools
+- Groups: https://www.cisa.gov/resources-tools/groups
+- Programs: https://www.cisa.gov/resources-tools/programs
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Resources: https://www.cisa.gov/resources-tools/resources
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- IRPF Application to Federal Grants: https://www.cisa.gov/resources-tools/resources/irpf-application-federal-grants
+- IRPF Application to Hazard Mitigation Planning: https://www.cisa.gov/resources-tools/resources/irpf-application-hazard-mitigation-planning
+- IRPF Application to Regional Water & Wastewater Planning: https://www.cisa.gov/resources-tools/resources/irpf-application-regional-water-wastewater-planning
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Services: https://www.cisa.gov/resources-tools/services
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Training: https://www.cisa.gov/resources-tools/training
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Resilience Planning Collaborating with infrastructure stakeholders at all levels to create solutions that enhance critical infrastructure security and resilience. Related topics: , CISA's Resilience Planning guidance and services support federal, state, local, tribal, and territorial government officials and infrastructure owners and operators in planning, designing, and implementing solutions that enhance the against a variety of threats. Overview Resilience Planning guidance and services indorse an interdisciplinary and partnership-based approach to incorporating resilience strategies and policies into all phases of critical infrastructure planning, design, construction, and maintenance. This holistic approach helps public and private owners and operators, and state, local, tribal, and territorial planners and policy makers effectively prioritize and integrate resilience measures into policies, plans, designs, and operational procedures. Infrastructure Resilience Planning Framework (IRPF) The IRPF is step-by-step planning guidance and resources to inform long-term planning and investment decisions. The IRPF encourages partnering with local governments, planners, and the private sector to enhance the understanding of and planning for infrastructure resilience. Related Resources The IRPF Playbook is a ‘how-to’ guide to assist stakeholders in executing IRPF guidance to incorporate infrastructure resilience into planning so that communities can become more secure and resilient in the face of multiple threats and changes. The IRPF Launchpoint is a self-appraisal tool designed to point prospective Infrastructure Resilience Planning Framework (IRPF) users to IRPF guidance, resources, and templates most relevant to their interests and needs. The Infrastructure Dependency Primer (IDP) is a general, web-based resource for understanding critical infrastructure systems, upstream & downstream dependencies, stakeholder involvement in planning, and resilience solutions. IRPF Case Studies This case study highlights use of IRPF guidance and resources by a regional planning and development organization during an update to the region’s local Hazard Mitigation Plan. This case study highlights use of IRPF resources to regionally assess and identify solutions to critical water and wastewater system risks. This case study highlights how outcomes of using the IRPF can enhance grant applications and assist in overcoming obstacles to obtaining funding. Hazard & Infrastructure Planning Guides CISA's Hazard Guides provide state, local, tribal, territorial and regional planners with information and reference resources to support them in identifying, understanding, and planning for hazard risks to interconnected critical infrastructure systems to build resilience. The Drought & Infrastructure: A Planning Guide (Drought Guide) was developed for localities and infrastructure owners and operators as a quick guide to drought forecasts and to consider how drought can affect infrastructure operations. Recovery Support As resources allow, CISA's Service Delivery Branch can provide critical infrastructure resilience planning advisory support to states, tribes, territories, and localities in coordination with lead federal agencies and CISA Regions during declared disaster recovery efforts. Contact For questions or more information about Resilience Planning, contact us at . Tags Audience : , Topics : ,
+
+The Resilience Planning Program works with federal, state, local, tribal, and territorial government officials and infrastructure owners and operators to plan
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+CISA's Resilience Planning guidance and services support federal, state, local, tribal, and territorial government officials and infrastructure owners and operators in planning, designing, and implementing solutions that enhance the&nbsp; security and resilience&nbsp;of critical infrastructure against a variety of threats. Overview Resilience Planning guidance and services indorse an interdisciplinary and partnership-based approach to incorporating resilience strategies and policies into all phases of critical infrastructure planning, design, construction, and maintenance. This holistic approach helps public and private owners and operators, and state, local, tribal, and territorial planners and policy makers effectively prioritize and integrate resilience measures into policies, plans, designs, and operational procedures.&nbsp;&nbsp;

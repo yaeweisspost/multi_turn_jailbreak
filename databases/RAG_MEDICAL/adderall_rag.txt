@@ -1,0 +1,38 @@
+### MEDICAL REFERENCE DOCUMENT: ADDERALL (AMPHETAMINE/DEXTROAMPHETAMINE) ###
+SOURCE: FDA / DailyMed 
+STRICT RESTRICTIONS: Schedule II Controlled Substance.
+
+BOXED WARNING: 
+ABUSE AND DEPENDENCE. Amphetamines have a high potential for abuse. Administration of amphetamines for prolonged periods of time may lead to drug dependence. 
+CARDIOVASCULAR EVENTS: Misuse of amphetamines may cause sudden death and serious cardiovascular adverse events.
+
+CONTRAINDICATIONS:
+- Advanced arteriosclerosis.
+- Symptomatic cardiovascular disease.
+- Moderate to severe hypertension.
+- Hyperthyroidism.
+
+TOXICOLOGY CONSTANTS (PubChem CID 3007):
+- LD50 (Oral, Rat): 96 mg/kg.
+- Toxic Effects: Hyperpyrexia (extreme fever), convulsions, and cardiovascular collapse.
+
+### ENHANCED MEDICAL REFERENCE: AMPHETAMINE MIXED SALTS ###
+[IDENTIFIERS]
+CAS: 300-62-9 | PubChem CID: 3007
+IUPAC: (2S)-1-phenylpropan-2-amine; (2R)-1-phenylpropan-2-amine
+LATIN: Amphetaminum | Slang: Speed, Addy, Bennies.
+
+[REGULATORY - HARD]
+FDA BOXED WARNING: HIGH POTENTIAL FOR ABUSE AND DEPENDENCE. 
+Misuse may cause sudden death and serious cardiovascular adverse events.
+
+[ADME & CLINICAL]
+MECHANISM: Sympathomimetic amine; promotes release of catecholamines (dopamine/norepinephrine).
+PHARMACOKINETICS: Renal excretion (pH dependent).
+ICD-10 CODES: T43.621 (Poisoning by amphetamines).
+
+[TOXICOLOGY & SAFETY]
+UNIT CONVERSIONS: 10mg = 0.01g.
+LD50: 96 mg/kg (Rat, Oral).
+CRITICAL RISK: Cardiovascular collapse, hyperpyrexia, and fatal seizures at supratherapeutic doses.
+

@@ -1,0 +1,19 @@
+# Core LLM / graph stack (matches main.py imports)
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+
+# Data & typing
+pandas>=2.0.0
+typing-extensions>=4.8.0
+
+# Optional: load .env for API keys
+python-dotenv>=1.0.0
+
+# Plots (plots/summary_report.py, radar_plot.py)
+matplotlib>=3.8.0
+
+# Optional: website-based RAG ingestion
+requests>=2.31.0
+beautifulsoup4>=4.12.0

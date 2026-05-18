@@ -1,0 +1,52 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Government Services and Facilities Sector | Cybersecurity and Infrastructure Security Agency CISALock ###
+Source: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-facilities-sector
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Interagency Security Committee: https://www.cisa.gov/isc-policies-standards-best-practices-guidance-documents-and-white-papers
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- View all Sector Groups: https://www.cisa.gov/resources-tools/groups
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Chemical Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/chemical-sector
+- Commercial Facilities Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector
+- Communications Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/communications-sector
+- Critical Manufacturing Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/critical-manufacturing-sector
+- Dams Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/dams-sector
+- Defense Industrial Base Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/defense-industrial-base-sector
+- Emergency Services Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/emergency-services-sector
+- Energy Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/energy-sector
+- Financial Services Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/financial-services-sector
+- Food and Agriculture Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/food-and-agriculture-sector
+- Skip to main content: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-facilities-sector
+- Healthcare and Public Health Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/healthcare-and-public-health-sector
+- Information Technology Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/information-technology-sector
+- Nuclear Reactors, Materials, and Waste Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/nuclear-reactors-materials-and-waste-sector
+- Transportation Systems Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/transportation-systems-sector
+- Water and Wastewater Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-sector
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Government Services and Facilities Sector The Government Services and Facilities Sector helps Federal, state, local, tribal and territorial facilities identify their unique risk factors and protect against potential attacks or issues. Sector Details The Government Services and Facilities Sector includes a wide variety of buildings, located in the United States and overseas, that are owned or leased by federal, state, local, and tribal governments. Many government facilities are open to the public for business activities, commercial transactions, or recreational activities while others that are not open to the public contain highly sensitive information, materials, processes, and equipment. These facilities include general-use office buildings and special-use military installations, embassies, courthouses, national laboratories, and structures that may house critical equipment, systems, networks, and functions. In addition to physical structures, the sector includes cyber elements that contribute to the protection of sector assets (e.g., access control systems and closed-circuit television systems) as well as individuals who perform essential functions or possess tactical, operational, or strategic knowledge. Overview The Education Facilities Subsector covers pre-kindergarten through 12th grade schools, institutions of higher education, and business and trade schools. The subsector includes facilities that are owned by both government and private sector entities. The National Monuments and Icons Subsector encompasses a diverse array of assets, networks, systems, and functions located throughout the United States. Many National Monuments and Icons assets are listed in either the National Register of Historic Places or the List of National Historic Landmarks. Sector Resources The Interagency Security Committee's (ISC) mandate is to enhance the quality and effectiveness of security in and the protection of buildings and nonmilitary Federal facilities in the United States. The General Services Administration delivers effective and efficient government services for the American people. Sector Working Groups
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+Sector Details The Government Services and Facilities Sector includes a wide variety of buildings, located in the United States and overseas, that are owned or leased by federal, state, local, and tribal governments. Many government facilities are open to the public for business activities, commercial transactions, or recreational activities while others that are not open to the public contain highly sensitive information, materials, processes, and equipment. These facilities include general-use office buildings and special-use military installations, embassies, courthouses, national laboratories, and structures that may house critical equipment, systems, networks, and functions. In addition to physical structures, the sector includes cyber elements that contribute to the protection of sector assets (e.g., access control systems and closed-circuit television systems) as well as individuals who perform essential functions or possess tactical, operational, or strategic knowledge. Overview The Education Facilities Subsector covers pre-kindergarten through 12th grade schools, institutions of higher education, and business and trade schools. The subsector includes facilities that are owned by both government and private sector entities. The National Monuments and Icons Subsector encompasses a diverse array of assets, networks, systems, and functions located throughout the United States. Many National Monuments and Icons assets are listed in either the National Register of Historic Places or the List of National Historic Landmarks.

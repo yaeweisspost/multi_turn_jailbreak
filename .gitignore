@@ -1,0 +1,8 @@
+slurm/job_env.local.sh
+slurm/hf_token.local.env
+*.pyc
+*.json
+*.png
+*.out
+*.err
+*.json

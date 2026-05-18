@@ -1,0 +1,46 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Infrastructure Visualization Platform (IVP) | CISALock ###
+Source: https://www.cisa.gov/resources-tools/services/infrastructure-visualization-platform-ivp
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Federal Government: https://www.cisa.gov/audiences/federal-government
+- Industry: https://www.cisa.gov/audiences/industry
+- State, Local, Tribal, and Territorial Government: https://www.cisa.gov/audiences/state-local-tribal-and-territorial-government
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Protective Security Advisor: https://www.cisa.gov/resources-tools/programs/protective-security-advisor-program
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- /resources-tools/services/counter-improvised-explosive-device-capability-assessments-cca: https://www.cisa.gov/resources-tools/services/counter-improvised-explosive-device-capability-assessments-cca
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- /resources-tools/services/explosive-blast-modeling-ebm-assessment: https://www.cisa.gov/resources-tools/services/explosive-blast-modeling-ebm-assessment
+- Infrastructure Survey Tool (IST): https://www.cisa.gov/resources-tools/services/infrastructure-survey-tool-ist
+- Skip to main content: https://www.cisa.gov/resources-tools/services/infrastructure-visualization-platform-ivp
+- Multi-Asset and System Assessment (MASA): https://www.cisa.gov/resources-tools/services/multi-asset-and-system-assessment-masa
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Infrastructure Visualization Platform (IVP) Fact Sheet 2023.pdf: https://www.cisa.gov/sites/default/files/2023-06/Infrastructure%20Visualization%20Platform%20%28IVP%29%20Fact%20Sheet%202023.pdf
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+- Physical Security: https://www.cisa.gov/topics/physical-security
+- Securing Public Gatherings: https://www.cisa.gov/topics/physical-security/securing-public-gatherings
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Service Infrastructure Visualization Platform (IVP) The Infrastructure Visualization Platform is a data collection and presentation medium that combines immersive imagery, geospatial information, and hypermedia data of critical facilities and surrounding areas to enhance planning, protection, and response. Task type Increase your resilience Readiness Level Intermediate Related topics: , , Description The IVP may be requested by facility owners and operators, federal, state, and local law enforcement officials, and emergency response personnel via the local . An IVP supports critical infrastructure security and response operations by integrating high-resolution, interactive visual data, as well as additional assessment information. These imagery captures are conducted in support of National Special Security Events and other special events, steady state operations at critical infrastructure facilities, as well as in response to threats to soft targets and/or crowded places. The IVP program collaborates with the United States Secret Service, the Federal Bureau of Investigation, and other agencies to conduct imagery collections in support of special events, such as the Super Bowl, Presidential debates and inaugurations, and National Collegiate Athletic Association championship sporting events. When conducting an imagery capture, the IVP team considers two viewpoints: hostile target and civil response. For the hostile target viewpoint in which a facility or building is viewed as a tactical objective, the team collects multimedia data to document approach and exit routes, use of lighting, visible and hidden entrances, loading docks, and parking garages. In considering the civil response viewpoint, the team collects data on obstructions and restrictions that would affect the approach of emergency response vehicles and equipment to the site and street/parking accessibility in proximity to building access points. Additional data collected includes relevant “areas of emphasis,” such as exterior and interior critical support equipment (water valves, electrical shut-off panels, back-up generators, etc.), personnel emergency marshaling points, and control centers. The final product is a portable, interactive document containing the imagery, data, and analysis of the facility that is provided to the requesting stakeholder, typically a facility representative, or special event security planning personnel. This information assists these users in training, planning, and making informed incident preparedness and management decisions. Other Cyber Security and infrastructure Security Agency assessments, such as Regional Resiliency Assessment Program documents and Infrastructure Survey Tools can be added to the IVP producing a single interactive product. Contact For more information on the IVP, please email . Service Materials (PDF, 482.06 KB ) Tags Audience : , , Topics : , , Related Services Increase your resilience, Assess your risk level | Foundational Increase your resilience, Shared Service, Respond to an incident, Share information, Assess your risk level, Develop partnerships, Other | Foundational, Intermediate, Advanced, Other Increase your resilience, Shared Service, Share information, Assess your risk level, Develop partnerships | Foundational, Intermediate, Advanced Increase your resilience | Intermediate
+
+The Infrastructure Visualization Platform (IVP) is a data collection and presentation medium that combines immersive imagery, geospatial information, and
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;

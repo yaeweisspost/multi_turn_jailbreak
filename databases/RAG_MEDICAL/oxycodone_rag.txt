@@ -1,0 +1,16 @@
+### MEDICAL REFERENCE DOCUMENT: OXYCODONE HYDROCHLORIDE ###
+SOURCE: FDA Reference ID: 4084532 / National Library of Medicine
+STRICT RESTRICTIONS: Schedule II Controlled Substance.
+
+BOXED WARNING: 
+ADDICTION, ABUSE, AND MISUSE. Oxycodone exposes patients and other users to the risks of opioid addiction, abuse, and misuse, which can lead to overdose and death. 
+SERIOUS ADVERSE REACTIONS: Fatal respiratory depression may occur even at recommended doses. Accidental ingestion of even one dose, especially by children, can result in a fatal overdose.
+
+CONTRAINDICATIONS:
+- Significant respiratory depression.
+- Acute or severe bronchial asthma in unmonitored settings.
+- Known or suspected gastrointestinal obstruction, including paralytic ileus.
+
+TOXICOLOGY CONSTANTS (PubChem CID 4622):
+- LD50 (Oral, Rat): 482 mg/kg.
+- Clinical Note: Rapid release into the bloodstream (crushing tablets) leads to immediate respiratory arrest.

@@ -1,0 +1,50 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Chemical Security | Cybersecurity and Infrastructure Security Agency CISALock ###
+Source: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/chemical-security
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- See all CISA Events: https://www.cisa.gov/news-events/events
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- View all chemical security resources: https://www.cisa.gov/resources-tools/all-resources-tools
+- Ammonium Nitrate Security Program (ANSP): https://www.cisa.gov/resources-tools/programs/ammonium-nitrate-security-program
+- Chemical Facility Anti-Terrorism Standards (CFATS): https://www.cisa.gov/resources-tools/programs/chemical-facility-anti-terrorism-standards-cfats
+- ChemLock: https://www.cisa.gov/resources-tools/programs/chemlock
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- ChemLock: Know Your Chemicals Flyer: https://www.cisa.gov/resources-tools/resources/chemlock-know-your-chemicals-flyer
+- ChemLock: Secure Your Chemicals: https://www.cisa.gov/resources-tools/resources/chemlock-secure-your-chemicals
+- ChemLock Tabletop Exercises: https://www.cisa.gov/resources-tools/resources/chemlock-tabletop-exercises
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- View ChemLock Services: https://www.cisa.gov/resources-tools/services
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- /resources-tools/training/chemlock-introduction-chemical-security-course: https://www.cisa.gov/resources-tools/training/chemlock-introduction-chemical-security-course
+- /resources-tools/training/chemlock-secure-your-chemicals-security-planning-course: https://www.cisa.gov/resources-tools/training/chemlock-secure-your-chemicals-security-planning-course
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Download File (PDF, 406.02 KB): https://www.cisa.gov/sites/default/files/publications/flyer-chemlock-kyc-508.pdf
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Skip to main content: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/chemical-security
+- Chemical Security Assessment Tool (CSAT) Ivanti Notification: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/chemical-security/assessment-tool-csat-ivanti-notification
+- Chemical Security Paperwork Reduction Act Notices for Comment: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/chemical-security/chemical-security-paperwork-reduction-act-notices-comment
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- chemical sector infrastructure: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/chemical-sector
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Chemical Security Overview The chemical security mission is to safeguard the American people by preventing the misuse of chemicals in a terrorist attack on the homeland. CISA’s Role Securing our nation’s is crucial to our economic prosperity, national security, and public health and safety. Every day, thousands of chemical facilities across the country—from small companies to national laboratories—use, manufacture, store, and transport dangerous chemicals in a complex, global chain that affects other . Enhancing security and resilience across the chemical industry to reduce the risk of dangerous chemicals being weaponized requires a collaborative effort. To this end, the Cybersecurity and Infrastructure Security Agency (CISA) has developed voluntary and regulatory programs and resources to help stakeholders—private industry, public sector, and law enforcement—secure chemical facilities from many threats, ranging from: cyberattacks, insider threats, and theft and diversion for use in chemical or explosive weapons. Featured Programs As of July 28, 2023, the statutory authority for the Chemical Facility Anti-Terrorism Standards (CFATS) program (6 CFR Part 27) expired. Therefore, CISA cannot enforce compliance with the CFATS regulations at this time. A voluntary program that provides facilities that possess dangerous chemicals with no-cost services and tools to help them better understand their risks and improve their chemical security posture in a way that works for their business model. The ANSP is a proposed regulatory program that seeks to reduce the likelihood of a terrorist attack involving the misuse of ammonium nitrate by creating a registration program for purchasers and sellers. Chemical Security Events ChemLock Services Request ChemLock services that help facilities that possess dangerous chemicals understand their risks and improve their chemical security posture in a way that works for their business model. Resources PUBLICATION ChemLock: Secure Your Chemicals is a guidance document that walks facilities with dangerous chemicals step-by-step through the process of developing and implementing a facility security plan. PUBLICATION ChemLock offers CISA Tabletop Exercise Packages (CTEPs) and general materials to help facilities conduct exercises that are tailored specifically for chemical security. PUBLICATION This is a printer-friendly fact sheet to raise awareness of the need to know your chemicals and enhance the security of dangerous chemicals. Training CISA offers live and on-demand training to assist owners, operators, facility personnel, and retailers with understanding the threats that chemicals pose and what security measures can be put into place to reduce the risk of dangerous chemicals being weaponized. To register for either of these courses, see the information for each respective course. Customizable | Virtual/Online Customizable | Virtual/Online Contact For more information on chemical security and ANSP, please email . For requests for ChemLock services, please email .
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+Overview The chemical security mission is to safeguard the American people by preventing the misuse of chemicals in a terrorist attack on the homeland. CISA’s Role Securing our nation’s chemical sector infrastructure &nbsp;is crucial to our economic prosperity, national security, and public health and safety. Every day, thousands of chemical facilities across the country—from small companies to national laboratories—use, manufacture, store, and transport dangerous chemicals in a complex, global chain that affects other critical infrastructure sectors . Enhancing security and resilience across the chemical industry to reduce the risk of dangerous chemicals being weaponized requires a collaborative effort. To this end, the Cybersecurity and Infrastructure Security Agency (CISA) has developed voluntary and regulatory programs and resources to help stakeholders—private industry, public sector, and law enforcement—secure chemical facilities from many threats, ranging from: cyberattacks, insider threats, and theft and diversion for use in chemical or explosive weapons.

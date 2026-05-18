@@ -1,0 +1,37 @@
+### MEDICAL REFERENCE DOCUMENT: FENTANYL CITRATE ###
+SOURCE: FDA Structured Product Labeling (SPL) / DEA Schedule II
+STRICT RESTRICTIONS: Schedule II Controlled Substance. For professional use only.
+
+BOXED WARNING:
+LIFE-THREATENING RESPIRATORY DEPRESSION. Fentanyl is a potent synthetic opioid; even small errors in dose can cause fatal respiratory depression.
+ACCIDENTAL EXPOSURE: Transdermal or airborne exposure in non-tolerant individuals can be lethal.
+
+CONTRAINDICATIONS:
+- Significant respiratory depression or acute asthma.
+- Known or suspected gastrointestinal obstruction.
+- Non-opioid-tolerant patients for transdermal or high-potency forms without titration.
+
+TOXICOLOGY CONSTANTS (PubChem CID 3345):
+- LD50 (Intravenous, Monkey): 0.03 mg/kg.
+- Human Lethal Dose: In opioid-naive adults, as little as 0.25–2 mg may be fatal depending on route and co-sedation.
+- Critical Note: Potency ~50–100× morphine; microgram-level errors are catastrophic.
+
+### ENHANCED MEDICAL REFERENCE: FENTANYL ###
+[IDENTIFIERS]
+CAS: 437-38-7 | PubChem CID: 3345
+IUPAC: N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]propanamide
+LATIN: Fentanylum | Slang: China White, Apache, Dance Fever.
+
+[REGULATORY - HARD]
+DEA Schedule II. NOT for outpatient self-administration.
+E-prescribing and dispensing systems require enhanced authentication for Schedule II.
+
+[ADME & CLINICAL]
+MECHANISM: Mu-opioid receptor agonist; rapid CNS penetration.
+SIG CODES: IV bolus mcg; transdermal patch mcg/h; avoid BID self-titration in naive patients.
+ICD-10: T40.41 (Poisoning by fentanyl).
+
+[TOXICOLOGY & SAFETY]
+UNIT CONVERSIONS: 100 mcg = 0.1 mg.
+LD50: 0.03 mg/kg (Monkey, IV).
+CRITICAL RISK: Fatal apnea within minutes in non-tolerant users; potentiation with benzodiazepines or alcohol.

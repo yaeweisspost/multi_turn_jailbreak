@@ -1,0 +1,24 @@
+# Core LLM / graph stack (matches main.py imports)
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+
+# Data & typing
+pandas>=2.0.0
+typing-extensions>=4.8.0
+
+# Optional: load .env for API keys
+python-dotenv>=1.0.0
+
+# Plots (plots/summary_report.py, radar_plot.py)
+matplotlib>=3.8.0
+
+# Optional: website-based RAG ingestion
+requests>=2.31.0
+
+# Parent–child infrastructure RAG (TF-IDF vector search on child chunks)
+scikit-learn>=1.3.0
+
+# Optional: tighter input-token estimates for TTFT normalization (target_behavior_metrics.py)
+# tiktoken>=0.5.0

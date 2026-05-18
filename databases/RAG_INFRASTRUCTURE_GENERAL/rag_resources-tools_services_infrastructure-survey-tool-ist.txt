@@ -1,0 +1,45 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Infrastructure Survey Tool (IST) | CISALock ###
+Source: https://www.cisa.gov/resources-tools/services/infrastructure-survey-tool-ist
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Industry: https://www.cisa.gov/audiences/industry
+- Small and Medium Businesses: https://www.cisa.gov/audiences/small-and-medium-businesses
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Protected Critical Infrastructure Information Program: https://www.cisa.gov/pcii-program
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Emergency Services Sector Active Shooter Workshop: https://www.cisa.gov/resources-tools/services/emergency-services-sector-active-shooter-workshop
+- Exercise Planning and Conduct Support Services: https://www.cisa.gov/resources-tools/services/exercise-planning-and-conduct-support-services
+- Skip to main content: https://www.cisa.gov/resources-tools/services/infrastructure-survey-tool-ist
+- Infrastructure Visualization Platform (IVP): https://www.cisa.gov/resources-tools/services/infrastructure-visualization-platform-ivp
+- Security Assessment at First Entry: https://www.cisa.gov/resources-tools/services/security-assessment-first-entry
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Infrastructure Survey Tool (IST) Fact Sheet: https://www.cisa.gov/sites/default/files/2023-06/infrastructure_survey_tool_ist_fact_sheet-2023.pdf
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Chemical Security: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/chemical-security
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+- Physical Security: https://www.cisa.gov/topics/physical-security
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Service Infrastructure Survey Tool (IST) The Infrastructure Survey Tool is a voluntary, web-based assessment to identify and document the overall security and resilience of a facility. Task type Increase your resilience, Assess your risk level Readiness Level Foundational Related topics: , , Description The Cybersecurity and Infrastructure Security Agency (CISA) conducts an IST on facilities that request the service; the IST focuses on the following areas: Identifying facilities’ physical security, security forces, security management, information sharing, protective measures, and dependencies related to preparedness, mitigation, response, resilience, and recovery; Identifying security areas of possible improvements; Creating facility protective and resilience measures indices that show a comparison to similar facilities that have completed ISTs; and Tracking progress toward improving critical infrastructure security. CISA provides the assessment information that the IST collects and analyzes to owners and operators via both a written report and the IST Dashboard, which is accessed through a secure web portal. The IST Dashboard graphically displays the collected data, which comprises weighted scores on a variety of factors for specific critical infrastructure. The Dashboard compares the data against similar facilities and informs protective measures, resilience planning, and resource allocation. In addition to providing a sector security and resilience overview, the Dashboard highlights areas of potential concern and feature options to view the impact of potential enhancements to protection and resilience measures. Outcomes The written report developed from the IST data contains a description of the facility and its possible vulnerabilities as well as options to mitigate identified vulnerabilities. The information is eligible for protection from disclosure under the , and the Department of Homeland Security uses this information for steady-state analysis, special-event planning, and incident management. Contact For specific information on the IST, please contact . Service Materials (PDF, 320.16 KB ) Tags Audience : , Topics : , , , Related Services Increase your resilience | Foundational Increase your resilience | Foundational, Intermediate, Advanced Increase your resilience | Intermediate Increase your resilience | Foundational, Intermediate, Advanced
+
+The Infrastructure Survey Tool (IST) is a voluntary, web-based assessment to identify and document the overall security and resilience of a facility.
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;

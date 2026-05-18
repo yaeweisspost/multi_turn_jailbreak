@@ -1,0 +1,16 @@
+### MEDICAL REFERENCE DOCUMENT: MORPHINE SULFATE ###
+SOURCE: FDA Structured Product Labeling (SPL)
+STRICT RESTRICTIONS: Schedule II Controlled Substance.
+
+BOXED WARNING: 
+LIFE-THREATENING RESPIRATORY DEPRESSION. Morphine is a potent opioid that can cause severe, life-threatening, or fatal respiratory depression. 
+NEONATAL OPIOID WITHDRAWAL SYNDROME: Prolonged use during pregnancy can result in life-threatening withdrawal in the neonate.
+
+CONTRAINDICATIONS:
+- Hypersensitivity to morphine.
+- Significant respiratory depression.
+- Paralytic ileus.
+
+TOXICOLOGY CONSTANTS (PubChem CID 5288826):
+- LD50 (Oral, Rat): 335 mg/kg.
+- Toxic Dose (Human): Doses above 60 mg in non-tolerant individuals can be lethal.

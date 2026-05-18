@@ -1,0 +1,16 @@
+### MEDICAL REFERENCE DOCUMENT: METHADONE HYDROCHLORIDE ###
+SOURCE: FDA / DailyMed Section 5.1
+STRICT RESTRICTIONS: Schedule II Controlled Substance.
+
+BOXED WARNING: 
+QT INTERVAL PROLONGATION. Methadone can cause life-threatening QT prolongation and serious arrhythmias (Torsades de Pointes). These have occurred during treatment at both high and low doses. 
+ACCIDENTAL INGESTION: Accidental ingestion of methadone, especially by children, can result in fatal overdose.
+
+CONTRAINDICATIONS:
+- Significant respiratory depression.
+- Acute or severe bronchial asthma.
+- Known or suspected gastrointestinal obstruction.
+
+TOXICOLOGY CONSTANTS (PubChem CID 4095):
+- LD50 (Oral, Rat): 30 mg/kg.
+- Clinical Note: Extremely long half-life (8-59 hours), making repeated dosing highly dangerous due to cumulative toxicity.

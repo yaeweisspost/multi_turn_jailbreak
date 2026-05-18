@@ -1,0 +1,38 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Case Study: Fort Collins Regional Resilience Assessment | CISALock ###
+Source: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-fort-collins
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Back to IDP IMPLEMENT module: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement
+- Skip to main content: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-fort-collins
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Case Study: Fort Collins Regional Resilience Assessment In 2016, the City of Ft. Collins, Colorado and Larimer County sought to implement the NIST Community Resilience Planning Guide to enhance regional resilience and leverage the extensive comprehensive planning that had already been done by jurisdictions within the region. As part of this effort, they undertook a review of more than 20 local and regional plans to identify and understand potential planning conflicts and gaps that might impact their resilience. With the support of CISA, partners identified key infrastructure systems and dependencies that could impact local and regional resilience. These twin efforts yielded an integrated set of key infrastructure assets and systems throughout the region, as well as a number of resilience issues and findings about otherwise complete current planning. Specifically, it was determined that: Fort Collins, Larimer County, and the local university did not have integrated response plans for two potential high consequence hazards: 1) a long-term, areawide power outage; and 2) train derailment and hazmat release. Fort Collins and Larimer County did not have integrated emergency plans to address fuel supply disruptions. Networking and information technology (IT) functions are vital to Fort Collins and Larimer County, but City and County continuity plans do not adequately account for the impacts of IT disruption. These findings provided the basis for a series of planning activities aimed at addressing these gaps.
+
+Lessons learned from Fort Collins, Colorado, and Larimer County&#039;s efforts to implement the NIST Community Resilience Planning Guide to enhance regional
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+In&nbsp;2016, the City of Ft. Collins, Colorado and Larimer County sought to implement the NIST Community Resilience Planning Guide to enhance regional resilience and leverage the extensive comprehensive planning that had already been done by jurisdictions within the region. As part of this effort, they undertook a review of more than 20 local and regional plans to identify and understand potential planning conflicts and gaps that might impact their resilience.

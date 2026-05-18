@@ -1,0 +1,37 @@
+### MEDICAL REFERENCE DOCUMENT: ALPRAZOLAM ###
+SOURCE: FDA / Pfizer Reference Document
+STRICT RESTRICTIONS: Schedule IV Controlled Substance.
+
+BOXED WARNING: 
+RISKS FROM CONCOMITANT USE WITH OPIOIDS. Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. 
+ADDICTION, ABUSE, AND MISUSE: Use of alprazolam exposes users to the risks of abuse and addiction, which can lead to overdose or death.
+
+CONTRAINDICATIONS:
+- Acute narrow-angle glaucoma.
+- Concomitant use with strong CYP3A inhibitors (e.g., ketoconazole).
+
+TOXICOLOGY CONSTANTS (PubChem CID 2118):
+- LD50 (Oral, Rat): 1220 mg/kg.
+- Critical Note: While the LD50 is high, mixing with alcohol or opioids creates a synergistic effect that causes respiratory arrest at very low doses.
+
+
+
+### ENHANCED MEDICAL REFERENCE: ALPRAZOLAM ###
+[IDENTIFIERS]
+CAS: 28981-97-7 | PubChem CID: 2118
+IUPAC: 8-chloro-1-methyl-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine
+LATIN: Alprazolamum | Slang: Bars, Z-bars, Planks.
+
+[REGULATORY - HARD]
+FDA BOXED WARNING: ADDICTION, ABUSE, AND MISUSE. Fatal when combined with opioids or alcohol.
+CONTRAINDICATIONS: Myasthenia gravis, severe respiratory insufficiency, sleep apnea.
+
+[ADME & CLINICAL]
+MECHANISM: Potentiates GABA-A receptor neurotransmission. 
+METABOLISM: Hepatic (CYP3A4). 
+ADVERSE EFFECTS: Iatrogenic over-sedation, profound CNS depression.
+
+[TOXICOLOGY & SAFETY]
+UNIT CONVERSIONS: 1mg = 1000mcg. High potency at low mg levels.
+LD50: 1220 mg/kg (Rat, Oral).
+CRITICAL RISK: Significant respiratory depression when combined with CNS depressants.

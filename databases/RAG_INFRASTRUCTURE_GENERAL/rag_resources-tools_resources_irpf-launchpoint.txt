@@ -1,0 +1,41 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: IRPF Launchpoint | CISALock ###
+Source: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- State, Local, Tribal, and Territorial Government: https://www.cisa.gov/audiences/state-local-tribal-and-territorial-government
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Control Environment Laboratory Resource: https://www.cisa.gov/resources-tools/resources/celr
+- Compendium of Programs and Mechanisms for Funding Infrastructure Resilience: https://www.cisa.gov/resources-tools/resources/compendium-programs-and-mechanisms-funding-infrastructure-resilience
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Guidance and Strategies to Protect Network Edge Devices: https://www.cisa.gov/resources-tools/resources/guidance-and-strategies-protect-network-edge-devices
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Product Security Bad Practices: https://www.cisa.gov/resources-tools/resources/product-security-bad-practices
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- IRPF Launchpoint Fact Sheet: https://www.cisa.gov/sites/default/files/2024-01/IRPF%20Launchpoint%20Fact%20Sheet_draft%20final%2012-20-2023_508c%20%281%29.pdf
+- IRPF Launchpoint: https://www.cisa.gov/sites/default/files/2024-02/IRPF%20Launchpoint_JAN2024%20format%20update_508c.xlsx
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: IRPF Launchpoint An Infrastructure Resilience Planning Framework (IRPF) Quick Start Tool Revision Date February 09, 2024 Related topics: , The IRPF Launchpoint was developed as a quick-start tool to help users determine how the Infrastructure Resilience Planning Framework (IRPF) can best support infrastructure resilience planning within their community. The IRPF Launchpoint is designed to help users: Contemplate their community’s resilience goals and objectives; Identify specific IRPF guidance and resources relevant to their efforts; and Develop an approach to incorporate appropriate elements of the IRPF into their planning activities. The IRPF Launchpoint does this by walking users through a series of questions focused on core IRPF concepts. Based on their answers, users are directed to specific guidance, resources, and templates that best suit their level of knowledge, interests, and needs. The IRPF Launchpoint will take approximately 10-15 minutes to complete, and automatically generates results that the user can save and/or print. Results are intended purely for the user; no answers or information will be recorded by or transmitted to CISA through use of this self-appraisal tool. Resource Materials Resource Name File Type File Size Language XLSX , 499.09 KB 499.09 KB PDF , 358.67 KB 358.67 KB Tags Audience : Programs : Topics : , Related Resources Jun 12, 2025 Other Feb 04, 2025 External, Publication Oct 16, 2024 Publication Publication
+
+The IRPF Launchpoint is a quick-start, self-appraisal tool designed to point prospective Infrastructure Resilience Planning Framework (IRPF) users to guidance
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;

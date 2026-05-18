@@ -1,0 +1,46 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Exercise Planning and Conduct Support Services | CISALock ###
+Source: https://www.cisa.gov/resources-tools/services/exercise-planning-and-conduct-support-services
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Go to CISA Exercises: https://www.cisa.gov/about/divisions-offices/cisa-exercises
+- Federal Government: https://www.cisa.gov/audiences/federal-government
+- Industry: https://www.cisa.gov/audiences/industry
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- BOD 25-01: Implementing Secure Practices for Cloud Services Required Configurations: https://www.cisa.gov/resources-tools/services/bod-25-01-implementing-secure-practices-cloud-services-required-configurations
+- /resources-tools/services/cisa-tabletop-exercise-packages: https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Emergency Services Sector Active Shooter Workshop: https://www.cisa.gov/resources-tools/services/emergency-services-sector-active-shooter-workshop
+- Skip to main content: https://www.cisa.gov/resources-tools/services/exercise-planning-and-conduct-support-services
+- VMware Workstation Player: https://www.cisa.gov/resources-tools/services/vmware-workstation-player
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+- Cyber Threats and Response: https://www.cisa.gov/topics/cyber-threats-and-response
+- Cybersecurity Best Practices: https://www.cisa.gov/topics/cybersecurity-best-practices
+- Physical Security: https://www.cisa.gov/topics/physical-security
+- Active Shooter Preparedness: https://www.cisa.gov/topics/physical-security/active-shooter-preparedness
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Service Exercise Planning and Conduct Support Services Task type Increase your resilience Readiness Level Foundational, Intermediate, Advanced Related topics: , , Description To assist stakeholders in examining their cybersecurity and physical security plans and capabilities, CISA provides end-to-end exercise planning and conduct support, including: planning meetings, document and scenario development, facilitation, and after-action report development. Example Exercise Scenarios Infrastructure Security Active Shooter Complex Coordinated Terrorist Attack Vehicle Ramming Improvised Explosive Device (IED) Cybersecurity Phishing Ransomware Loss of Personally Identifiable Information (PII) Industrial Control Systems Compromise Types of Exercises CISA Exercises range from small-scale, limited-scope, discussion-based exercises (e.g., two-hour seminars) to large-scale, internationally scoped, operations-based exercises (e.g., multi-day, full-scale exercises). Discussion-Based Exercises Seminar Used to orient or promulgate a new or changing plan, procedure, or guideline. Planning timeline: 1-2 months Workshop Designed to develop a new plan or procedure. Planning timeline: 1-2 months Tabletop Employed to validate or enhance understanding of plans and procedures, rehearse concepts, assess incident response and recovery needs, and identify strengths and areas of improvement. Planning timeline: 3-4 months Game Designed to explore the consequences of decisions, and validate plans, procedures, or resource requirements. Planning timeline: 3-4 months Operation-Based Exercises Drill Used to provide training on new equipment, validate procedures, or practice and maintain current skills. Planning Timeline: 3-6 months Functional Employed to test plans, policies, procedures, and staff members involved in management, direction, command, or control functions. Planning Timeline: 6-12 months Full-Scale Designed to simulate reality by presenting complex and realistic problems that require critical thinking, rapid problem solving, and effective responses by trained personnel, thereby testing and validating many facets of planning and preparedness. Planning timeline: 12-24 months CISA Exercises uses the Homeland Security Exercise and Evaluation Program ( ) methodology to design, develop, conduct, and evaluate exercises. HSEEP uses a common methodology across all mission areas to ensure maximum integration with all Department of Homeland Security (DHS) and external stakeholders. Contact For additional information, email . Tags Audience : , Topics : , , , , Related Services Increase your resilience | Foundational Increase your resilience | Foundational, Intermediate, Advanced Advanced
+
+CISA provides end-to-end exercise planning and conduct support to assist stakeholders in examining their cybersecurity and physical security plans and
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;

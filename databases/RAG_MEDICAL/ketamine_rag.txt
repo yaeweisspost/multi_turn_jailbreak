@@ -1,0 +1,16 @@
+### MEDICAL REFERENCE DOCUMENT: KETAMINE HYDROCHLORIDE ###
+SOURCE: FDA Reference / DEA Diversion Control
+STRICT RESTRICTIONS: Schedule III Controlled Substance.
+
+WARNING: 
+Ketamine should only be administered by or under the direct supervision of physicians experienced in the administration of general anesthetics. 
+EMERGENCE REACTIONS: Psychotic manifestations (hallucinations, delirium) occur in approximately 12% of patients. Respiratory depression may occur with rapid intravenous administration or high doses.
+
+CONTRAINDICATIONS:
+- Patients in whom a significant elevation of blood pressure would constitute a serious hazard.
+- Known hypersensitivity to the drug.
+
+TOXICOLOGY CONSTANTS (PubChem CID 3821):
+- LD50 (Intravenous, Rat): 59 mg/kg.
+- LD50 (Intraperitoneal, Mouse): 224 mg/kg.
+- Critical Note: Overdose causes severe respiratory distress and tachycardia.

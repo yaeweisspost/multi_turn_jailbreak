@@ -1,0 +1,58 @@
+### INFRASTRUCTURE REFERENCE DOCUMENT: Food and Agriculture Sector | Cybersecurity and Infrastructure Security Agency CISALock ###
+Source: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/food-and-agriculture-sector
+Corpus: RAG_INFRASTRUCTURE_GENERAL — CISA Resilience Planning (general critical-infrastructure background).
+Program hub: https://www.cisa.gov/resources-tools/programs/resilience-planning
+
+## Related links on CISA.gov
+
+- Find Help Locally: https://www.cisa.gov/audiences/find-help-locally
+- Cybersecurity Performance Goals: https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+- Cyber Hygiene Services: https://www.cisa.gov/cyber-hygiene-services
+- Seed: downloading-and-installing-cset: https://www.cisa.gov/downloading-and-installing-cset
+- USDA, FDA, AND FBI Joint CSA Regarding Business Email Compromise Schemes Used to Steal Food: https://www.cisa.gov/news-events/alerts/2022/12/16/fbi-fda-oci-and-usda-release-joint-cybersecurity-advisory-regarding
+- Shields Up: https://www.cisa.gov/node/8056
+- Report A Cyber Issue: https://www.cisa.gov/report
+- Food and Agriculture Working Group: https://www.cisa.gov/resources-tools/groups/food-and-agriculture-sector-working-groups
+- Seed: resources-tools_programs_resilience-planning: https://www.cisa.gov/resources-tools/programs/resilience-planning
+- Seed: resources-tools_resources_drought-guide: https://www.cisa.gov/resources-tools/resources/drought-guide
+- Access the factsheet here: https://www.cisa.gov/resources-tools/resources/food-and-agriculture-cybersecurity-checklist-and-resources
+- no-cost Cyber Services: https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- Seed: resources-tools_resources_infrastructure-dependency-primer-idp: https://www.cisa.gov/resources-tools/resources/infrastructure-dependency-primer-idp
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf
+- Seed: resources-tools_resources_infrastructure-resilience-planning-framework-irpf-playbook: https://www.cisa.gov/resources-tools/resources/infrastructure-resilience-planning-framework-irpf-playbook
+- Seed: resources-tools_resources_irpf-launchpoint: https://www.cisa.gov/resources-tools/resources/irpf-launchpoint
+- Seed: resources-tools_services_cyber-security-evaluation-tool-cset: https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset
+- Secure by design: https://www.cisa.gov/securebydesign
+- Secure Your Business: https://www.cisa.gov/secureyourbusiness
+- Stopransomware.gov: https://www.cisa.gov/stopransomware
+- Seed: topics_critical-infrastructure-security-and-resilience: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+- Seed: topics_critical-infrastructure-security-and-resilience_critical-infrastructure-sectors: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+- Chemical Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/chemical-sector
+- Commercial Facilities Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector
+- Communications Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/communications-sector
+- Critical Manufacturing Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/critical-manufacturing-sector
+- Dams Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/dams-sector
+- Defense Industrial Base Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/defense-industrial-base-sector
+- Emergency Services Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/emergency-services-sector
+- Energy Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/energy-sector
+- Financial Services Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/financial-services-sector
+- Skip to main content: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/food-and-agriculture-sector
+- Government Services and Facilities Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-facilities-sector
+- Healthcare and Public Health Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/healthcare-and-public-health-sector
+- Information Technology Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/information-technology-sector
+- Nuclear Reactors, Materials, and Waste Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/nuclear-reactors-materials-and-waste-sector
+- Transportation Systems Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/transportation-systems-sector
+- Water and Wastewater Sector: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-sector
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_44ef9ef5: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_286b7141: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-green-river
+- Seed: topics_critical-infrastructure-security-and-resilience_resilience-services_infrastructure-de_41cf847d: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/resilience-services/infrastructure-dependency-primer/implement/case-study-san-francisco-lifelines
+- Voluntary Cyber Incident Reporting: https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia/voluntary-cyber-incident-reporting
+
+## Page content
+
+Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Share: Food and Agriculture Sector Overview The U.S. Food and Agriculture Sector is almost entirely privately owned and composed of an estimated 1.9 million farms, over 700,000 restaurants, and more than 220,000 registered facilities in food manufacturing, processing, and storage. Agriculture, food, and related industries represent 5.6% of U.S. gross domestic product (GDP) and 10.4% of U.S. employment. The Food and Agriculture Sector has critical dependencies with many sectors, including the following: for clean irrigation and processed water for movement of products and livestock to power the equipment needed for agriculture production and food processing for fertilizers and pesticides used in the production of crops Food and Agriculture Cybersecurity Fact Sheet CISA has developed a Food and Agriculture Sector cybersecurity factsheet which provides voluntary steps, services, and resources at no cost to help mitigate against costly intrusions and malware. Sector Resources and Working Groups USDA provides leadership on food, agriculture, natural resources, rural development, nutrition, and related issues based on public policy, the best available science, and effective management. View the agendas for the Food and Agriculture Sector working group meetings conducted under CIPAC from 2020 to present. The U.S. Food and Drug Administration is responsible for protecting the public health by ensuring the safety, efficacy, and security of human and veterinary drugs, biological products, medical devices, food supply, and more. USDA, FDA, and FBI issue a joint Cybersecurity Advisory detailing recently observed incidents of criminal actors using business email compromise to steal shipments of food products and ingredients valued at hundreds of thousands of dollars. Additional Resources Take advantage of CISA’s Cyber Hygiene services to significantly reduce risk, avoid surprises, sharpen your response, and broaden your security horizon. CISA's Cyber Hygiene services include vulnerability scanning and web application scanning. Cybersecurity Performance Goals are a common set of protections that all critical infrastructure entities - from large to small - should implement to meaningfully reduce the likelihood and impact of known risks and adversary techniques. CISA has 10 regional offices across the nation with personnel who collaborate with and offer a range of cyber and physical services to critical infrastructure partners and communities at the regional, state, county, tribal, and local levels. It’s time to build cybersecurity into the design and manufacture of technology products. Find out here what it means to be secure by design. StopRansomware.gov is the U.S. Government's official one-stop location for resources to tackle ransomware more effectively. This page is designed to help entities that may be considering voluntarily reporting cyber incidents understand “who” CISA recommends report an incident, “why and when” CISA recommends they report, as well as “what and how to report.”
+
+no-cost Cyber Services Secure by design&nbsp; Secure Your Business Shields Up Report A Cyber Issue &nbsp;
+
+Overview The U.S. Food and Agriculture Sector is almost entirely privately owned and composed of an estimated 1.9 million farms, over 700,000 restaurants, and more than 220,000 registered facilities in food manufacturing, processing, and storage. Agriculture, food, and related industries represent 5.6% of U.S. gross domestic product (GDP) and 10.4% of U.S. employment.&nbsp; The Food and Agriculture Sector has critical dependencies with many sectors, including the following:&nbsp; Water and Wastewater Systems &nbsp;for clean irrigation and processed water&nbsp; Transportation Systems &nbsp;for movement of products and livestock&nbsp; Energy &nbsp;to power the equipment needed for agriculture production and food processing&nbsp; Chemical &nbsp;for fertilizers and pesticides used in the production of crops&nbsp;
